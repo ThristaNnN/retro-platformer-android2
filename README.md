@@ -22,6 +22,14 @@ Jeu de plateforme rétro natif pour Android, inspiré des jeux de plateforme cla
 
 Atteignez le drapeau pour terminer un niveau. Terminez les 20 niveaux sans mourir pour gagner. Les ennemis à piquants ne peuvent pas être écrasés.
 
+## Télécharger l’APK depuis GitHub
+
+1. Ouvrez l’onglet **Actions** du dépôt et sélectionnez le workflow **Android APK** correspondant à cette branche ou à la PR.
+2. Attendez que l’exécution soit verte, puis téléchargez l’artefact **pixel-adventure-debug-apk** en bas de la page de la run.
+3. Décompressez le ZIP téléchargé et installez le fichier `app-debug.apk` sur un appareil Android 6.0 ou supérieur.
+
+L’artefact est conservé pendant 30 jours. Sur une tablette, utilisez le site GitHub dans le navigateur si le bouton de téléchargement n’apparaît pas dans l’application.
+
 ## Compiler l’APK
 
 Prérequis : JDK 17 et Android SDK Platform 34.
