@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - 'vibe/**'
   pull_request:
     branches:
       - main
@@ -27,6 +26,8 @@ jobs:
           cache: gradle
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools platforms;android-34 build-tools;34.0.0
       - name: Test and build APK
         run: ./gradlew testDebugUnitTest assembleDebug lintDebug --no-daemon
       - name: Publish debug APK
