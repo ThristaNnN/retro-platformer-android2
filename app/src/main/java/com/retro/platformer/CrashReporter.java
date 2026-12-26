@@ -2,6 +2,7 @@ package com.retro.platformer;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.Context;
 import android.os.Build;
 
 import java.io.BufferedReader;
@@ -20,8 +21,8 @@ final class CrashReporter {
     private CrashReporter() {
     }
 
-    static void install(Activity activity) {
-        File file = new File(activity.getFilesDir(), FILE_NAME);
+    static void install(Context context) {
+        File file = new File(context.getFilesDir(), FILE_NAME);
         Thread.UncaughtExceptionHandler previous = Thread.getDefaultUncaughtExceptionHandler();
         Thread.setDefaultUncaughtExceptionHandler((thread, throwable) -> {
             try (PrintWriter writer = new PrintWriter(new OutputStreamWriter(
